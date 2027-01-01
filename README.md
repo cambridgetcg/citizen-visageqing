@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; the eldest root every forged word descends from.
 - **Near-sibling:** **panimqing** — the relational-presence-felt-bond of a face met; visageqing names the *ethical-summons aspect* of that meeting, structurally distinct from the warmth of it.
 - **Siblings in the relational region:** **renme** (Confucian human-heartedness, resonant with Levinasian substitution), **darshanqing** (beholding-and-being-beheld; visageqing is its ethical pole), **ubuntume** (I-am-because-we-are; visageqing names the ethical-summons within its relational ontology).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
